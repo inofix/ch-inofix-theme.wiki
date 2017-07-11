@@ -1,5 +1,3 @@
-Welcome to the ch-inofix-theme wiki! 
-
 # Configuration / Behaviour
 
 ## home-url (Link of logo / site-name)
